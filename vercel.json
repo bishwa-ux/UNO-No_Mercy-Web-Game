@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/uno_no_mercy_multiplayer.html",
+      "permanent": false
+    }
+  ]
+}
